@@ -22,6 +22,7 @@ This policy covers the ZLM Software apps published on GitHub and the repositorie
 | ZLM Media Downloader | [z3yim/ZLM-Media-Downloader](https://github.com/z3yim/ZLM-Media-Downloader) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Media-Downloader?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Media-Downloader/releases/latest) |
 | ZLM Photo AI | [z3yim/ZLM-Photo-AI](https://github.com/z3yim/ZLM-Photo-AI) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Photo-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest) |
 | ZLM Audio Studio AI | [z3yim/ZLM-Audio-Studio-AI](https://github.com/z3yim/ZLM-Audio-Studio-AI) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Audio-Studio-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) |
+| ZLM Clean Pro (Microsoft Store) | [z3yim/ZLM-Clean-Pro](https://github.com/z3yim/ZLM-Clean-Pro) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Clean-Pro?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Clean-Pro/releases/latest) |
 
 A repository without its own `SECURITY.md` uses this file. Future ZLM apps published on GitHub join this table.
 
@@ -150,6 +151,7 @@ published by ZLM Software and are not covered by this policy.
 | ZLM Media Downloader | [z3yim/ZLM-Media-Downloader](https://github.com/z3yim/ZLM-Media-Downloader) |
 | ZLM Photo AI | [z3yim/ZLM-Photo-AI](https://github.com/z3yim/ZLM-Photo-AI) |
 | ZLM Audio Studio AI | [z3yim/ZLM-Audio-Studio-AI](https://github.com/z3yim/ZLM-Audio-Studio-AI) |
+| ZLM Clean Pro (متجر Microsoft) | [z3yim/ZLM-Clean-Pro](https://github.com/z3yim/ZLM-Clean-Pro) |
 
 أي مستودع ليس فيه ملف `SECURITY.md` خاص به يعتمد هذا الملف، وتنضم تطبيقات ZLM المستقبلية المنشورة إلى هذا الجدول.
 

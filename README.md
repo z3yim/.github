@@ -29,9 +29,10 @@
 | <img src="https://raw.githubusercontent.com/z3yim/ZLM-Media-Downloader/main/docs/screenshots/app-icon.png" width="40" alt=""> | **[ZLM Media Downloader](https://github.com/z3yim/ZLM-Media-Downloader)** | Download video and audio from YouTube, TikTok, Facebook and Instagram. Open source (MIT). | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Media-Downloader?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Media-Downloader/releases/latest) |
 | <img src="https://raw.githubusercontent.com/z3yim/ZLM-Photo-AI/main/docs/screenshots/app-icon.png" width="40" alt=""> | **[ZLM Photo AI](https://github.com/z3yim/ZLM-Photo-AI)** | Restore, upscale and edit photos with local AI. | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Photo-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest) |
 | <img src="https://raw.githubusercontent.com/z3yim/ZLM-Audio-Studio-AI/main/docs/assets/app-icon.png" width="40" alt=""> | **[ZLM Audio Studio AI](https://github.com/z3yim/ZLM-Audio-Studio-AI)** | Multi-track audio editing with local AI stem separation. | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Audio-Studio-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) |
+| <img src="https://raw.githubusercontent.com/z3yim/ZLM-Clean-Pro/main/docs/screenshots/app-icon.png" width="40" alt=""> | **[ZLM Clean Pro](https://github.com/z3yim/ZLM-Clean-Pro)** | Safe cleanup of Windows and Adobe caches, with browser data always protected. From the Microsoft Store. | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Clean-Pro?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Clean-Pro/releases/latest) |
 
 ### 🛡️ Our security commitments
-- **Signed updates.** Every update is checked with SHA-256 and a ZLM Software publisher signature before it is installed.
+- **Signed updates.** Every update is checked with SHA-256 and a ZLM Software publisher signature before it is installed. ZLM Clean Pro is updated by the Microsoft Store, which signs its packages.
   The signing key is never stored on GitHub. [How to check a file yourself](SECURITY.md#verify).
 - **Immutable releases.** Published release files cannot be replaced.
 - **Private by design.** Files are processed locally. No telemetry, no uploading of your files, no account.
@@ -62,9 +63,10 @@ These files apply to every ZLM Software repository that does not have its own co
 | **[ZLM Media Downloader](https://github.com/z3yim/ZLM-Media-Downloader)** | تنزيل الفيديو والصوت من YouTube وTikTok وFacebook وInstagram. مفتوح المصدر بترخيص MIT. |
 | **[ZLM Photo AI](https://github.com/z3yim/ZLM-Photo-AI)** | ترميم الصور وتكبيرها وتعديلها بالذكاء الاصطناعي على جهازك. |
 | **[ZLM Audio Studio AI](https://github.com/z3yim/ZLM-Audio-Studio-AI)** | تحرير صوتي متعدد المسارات مع فصل المصادر بالذكاء الاصطناعي على جهازك. |
+| **[ZLM Clean Pro](https://github.com/z3yim/ZLM-Clean-Pro)** | تنظيف آمن لذاكرة Windows وAdobe المؤقتة مع حماية دائمة لبيانات المتصفحات، من متجر Microsoft. |
 
 ### 🛡️ التزاماتنا الأمنية
-- **تحديثات موقّعة:** يُفحص كل تحديث ببصمة SHA-256 وبتوقيع ناشر ZLM Software قبل تثبيته، ومفتاح التوقيع لا يُحفظ على GitHub أبدًا. [طريقة التحقق بنفسك](SECURITY.md#arabic).
+- **تحديثات موقّعة:** يُفحص كل تحديث ببصمة SHA-256 وبتوقيع ناشر ZLM Software قبل تثبيته، ومفتاح التوقيع لا يُحفظ على GitHub أبدًا. [طريقة التحقق بنفسك](SECURITY.md#arabic). أما ZLM Clean Pro فيحدّثه متجر Microsoft الذي يوقّع حزمه.
 - **إصدارات غير قابلة للتعديل:** لا يمكن استبدال ملفات أي إصدار بعد نشره.
 - **الخصوصية أولًا:** تُعالج الملفات على جهازك، دون قياس استخدام، ودون رفع ملفاتك، ودون حساب.
 - **تنظيف آمن:** لا تحذف التطبيقات إلا داخل مجلداتها المعتمدة، ولا تتبع الروابط الرمزية أو نقاط الربط.
