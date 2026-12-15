@@ -53,14 +53,17 @@ A repository without its own `SECURITY.md` uses this file. Future ZLM apps publi
 3. Do not include passwords, API keys, tokens or other people's personal data.
 
 **What happens next**
-| Step | Target |
+
+The times below are estimated targets, not guaranteed commitments.
+
+| Step | Estimated target |
 |---|---|
-| First reply | Within 7 days |
-| Assessment and a fix plan | Within 30 days |
+| First reply | About 7 days |
+| Assessment and a fix plan | About 30 days |
 | Fix released | As soon as it is ready, as a new signed release |
 | Public advisory | After the fix is released, through GitHub Security Advisories, with credit if you want it |
 
-Please give us up to 90 days to release a fix before you publish details. ZLM Software is a small team, so we will tell
+Please give us up to 90 days (also an estimate) to release a fix before you publish details. ZLM Software is a small team, so we will tell
 you if a fix needs longer.
 
 ### In scope
@@ -172,14 +175,17 @@ published by ZLM Software and are not covered by this policy.
 3. لا تكتب كلمات مرور ولا مفاتيح API ولا رموز دخول ولا بيانات شخصية لغيرك.
 
 **ما يحدث بعد البلاغ**
-| الخطوة | الهدف |
+
+المدد التالية أهداف تقديرية وليست التزامات زمنية مضمونة.
+
+| الخطوة | الهدف التقديري |
 |---|---|
-| أول رد | خلال 7 أيام |
-| التقييم وخطة الإصلاح | خلال 30 يومًا |
+| أول رد | نحو 7 أيام |
+| التقييم وخطة الإصلاح | نحو 30 يومًا |
 | نشر الإصلاح | فور جاهزيته، في إصدار جديد موقّع |
 | الإعلان العام | بعد نشر الإصلاح، عبر GitHub Security Advisories، مع ذكر اسمك إن رغبت |
 
-نرجو منحنا حتى 90 يومًا لنشر الإصلاح قبل نشر التفاصيل. ZLM Software فريق صغير، وسنخبرك إن احتاج الإصلاح وقتًا أطول.
+نرجو منحنا حتى 90 يومًا تقريبًا لنشر الإصلاح قبل نشر التفاصيل. ZLM Software فريق صغير، وسنخبرك إن احتاج الإصلاح وقتًا أطول.
 
 ### ما يشمله البلاغ
 - التطبيقات المنشورة ومثبتاتها وفحص تحديثاتها.
