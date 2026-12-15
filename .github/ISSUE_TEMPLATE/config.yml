@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Security vulnerability / ثغرة أمنية
+    url: https://github.com/z3yim/.github/blob/main/SECURITY.md#reporting-a-vulnerability
+    about: Never in a public issue. Report privately from the repository's Security tab. / لا تنشرها في Issue عام، بل أبلغ بشكل خاص من تبويب Security في المستودع.
+  - name: Support / الدعم
+    url: https://github.com/z3yim/.github/blob/main/SUPPORT.md
+    about: Before you open an issue, update to the latest release. / قبل فتح بلاغ، حدّث إلى أحدث إصدار.
