@@ -23,6 +23,7 @@ This policy covers the ZLM Software apps published on GitHub and the repositorie
 | ZLM Photo AI | [z3yim/ZLM-Photo-AI](https://github.com/z3yim/ZLM-Photo-AI) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Photo-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Photo-AI/releases/latest) |
 | ZLM Audio Studio AI | [z3yim/ZLM-Audio-Studio-AI](https://github.com/z3yim/ZLM-Audio-Studio-AI) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Audio-Studio-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) |
 | ZLM Clean Pro (Microsoft Store) | [z3yim/ZLM-Clean-Pro](https://github.com/z3yim/ZLM-Clean-Pro) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Clean-Pro?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Clean-Pro/releases/latest) |
+| MP3zero | [z3yim/MP3zero](https://github.com/z3yim/MP3zero) | [![Latest](https://img.shields.io/github/v/release/z3yim/MP3zero?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/MP3zero/releases/latest) |
 
 A repository without its own `SECURITY.md` uses this file. Future ZLM apps published on GitHub join this table.
 
@@ -86,7 +87,7 @@ other people's data, do not degrade any service, and give us time to fix before 
 <a id="verify"></a>
 
 ### How updates are protected
-Every update to Media Downloader 1.1.3+, Photo AI 0.5.3+ and Audio Studio AI 0.6.2+ passes these checks before it is
+Every update to Media Downloader 1.1.3+, Photo AI 0.5.3+, Audio Studio AI 0.6.2+ and MP3zero 2.0.0+ passes these checks before it is
 installed:
 
 | Check | What it means |
@@ -152,6 +153,7 @@ published by ZLM Software and are not covered by this policy.
 | ZLM Photo AI | [z3yim/ZLM-Photo-AI](https://github.com/z3yim/ZLM-Photo-AI) |
 | ZLM Audio Studio AI | [z3yim/ZLM-Audio-Studio-AI](https://github.com/z3yim/ZLM-Audio-Studio-AI) |
 | ZLM Clean Pro (متجر Microsoft) | [z3yim/ZLM-Clean-Pro](https://github.com/z3yim/ZLM-Clean-Pro) |
+| MP3zero | [z3yim/MP3zero](https://github.com/z3yim/MP3zero) |
 
 أي مستودع ليس فيه ملف `SECURITY.md` خاص به يعتمد هذا الملف، وتنضم تطبيقات ZLM المستقبلية المنشورة إلى هذا الجدول.
 
@@ -204,7 +206,7 @@ published by ZLM Software and are not covered by this policy.
 لن نتخذ أي إجراء ضد بحث يلتزم بهذه السياسة: اختبر على جهازك وحساباتك فقط، ولا تصل إلى بيانات غيرك، ولا تعطّل أي خدمة، وامنحنا وقتًا للإصلاح قبل النشر.
 
 ### كيف تُحمى التحديثات
-كل تحديث لـ Media Downloader 1.1.3 وما بعده، وPhoto AI 0.5.3 وما بعده، وAudio Studio AI 0.6.2 وما بعده يمر بهذه الفحوص قبل تثبيته:
+كل تحديث لـ Media Downloader 1.1.3 وما بعده، وPhoto AI 0.5.3 وما بعده، وAudio Studio AI 0.6.2 وما بعده، وMP3zero 2.0.0 وما بعده يمر بهذه الفحوص قبل تثبيته:
 
 | الفحص | معناه |
 |---|---|
