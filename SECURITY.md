@@ -24,6 +24,7 @@ This policy covers the ZLM Software apps published on GitHub and the repositorie
 | ZLM Audio Studio AI | [z3yim/ZLM-Audio-Studio-AI](https://github.com/z3yim/ZLM-Audio-Studio-AI) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Audio-Studio-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) |
 | ZLM Clean Pro (Microsoft Store) | [z3yim/ZLM-Clean-Pro](https://github.com/z3yim/ZLM-Clean-Pro) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Clean-Pro?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Clean-Pro/releases/latest) |
 | MP3zero | [z3yim/MP3zero](https://github.com/z3yim/MP3zero) | [![Latest](https://img.shields.io/github/v/release/z3yim/MP3zero?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/MP3zero/releases/latest) |
+| ZLM Converter | [z3yim/ZLM-Converter](https://github.com/z3yim/ZLM-Converter) | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Converter?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Converter/releases/latest) |
 
 A repository without its own `SECURITY.md` uses this file. Future ZLM apps published on GitHub join this table.
 
@@ -87,7 +88,7 @@ other people's data, do not degrade any service, and give us time to fix before 
 <a id="verify"></a>
 
 ### How updates are protected
-Every update to Media Downloader 1.1.3+, Photo AI 0.5.3+, Audio Studio AI 0.6.2+ and MP3zero 2.0.0+ passes these checks before it is
+Every update to Media Downloader 1.1.3+, Photo AI 0.5.3+, Audio Studio AI 0.6.2+, MP3zero 2.0.0+ and ZLM Converter 1.0.0+ passes these checks before it is
 installed:
 
 | Check | What it means |
@@ -111,7 +112,7 @@ Get-FileHash .\<file> -Algorithm SHA256
 ```
 
 **2. Publisher signature (optional).** Download `<file>.zlmsig` from the same release into the same folder, then run
-this in Windows PowerShell. Set the app id (`ZLM.MediaDownloader`, `ZLM.PhotoAI` or `ZLM.AudioStudioAI`) and the
+this in Windows PowerShell. Set the app id (`ZLM.MediaDownloader`, `ZLM.PhotoAI`, `ZLM.AudioStudioAI` or `ZLM.Converter`) and the
 release version without the `v` (for example `1.1.3`):
 ```powershell
 $File = '.\<file>'; $AppId = 'ZLM.MediaDownloader'; $Version = '1.1.3'
@@ -154,6 +155,7 @@ published by ZLM Software and are not covered by this policy.
 | ZLM Audio Studio AI | [z3yim/ZLM-Audio-Studio-AI](https://github.com/z3yim/ZLM-Audio-Studio-AI) |
 | ZLM Clean Pro (متجر Microsoft) | [z3yim/ZLM-Clean-Pro](https://github.com/z3yim/ZLM-Clean-Pro) |
 | MP3zero | [z3yim/MP3zero](https://github.com/z3yim/MP3zero) |
+| ZLM Converter | [z3yim/ZLM-Converter](https://github.com/z3yim/ZLM-Converter) |
 
 أي مستودع ليس فيه ملف `SECURITY.md` خاص به يعتمد هذا الملف، وتنضم تطبيقات ZLM المستقبلية المنشورة إلى هذا الجدول.
 
@@ -206,7 +208,7 @@ published by ZLM Software and are not covered by this policy.
 لن نتخذ أي إجراء ضد بحث يلتزم بهذه السياسة: اختبر على جهازك وحساباتك فقط، ولا تصل إلى بيانات غيرك، ولا تعطّل أي خدمة، وامنحنا وقتًا للإصلاح قبل النشر.
 
 ### كيف تُحمى التحديثات
-كل تحديث لـ Media Downloader 1.1.3 وما بعده، وPhoto AI 0.5.3 وما بعده، وAudio Studio AI 0.6.2 وما بعده، وMP3zero 2.0.0 وما بعده يمر بهذه الفحوص قبل تثبيته:
+كل تحديث لـ Media Downloader 1.1.3 وما بعده، وPhoto AI 0.5.3 وما بعده، وAudio Studio AI 0.6.2 وما بعده، وMP3zero 2.0.0 وما بعده، وZLM Converter 1.0.0 وما بعده يمر بهذه الفحوص قبل تثبيته:
 
 | الفحص | معناه |
 |---|---|
@@ -230,7 +232,7 @@ Get-FileHash .\<file> -Algorithm SHA256
 
 <div dir="rtl" lang="ar">
 
-**2. توقيع الناشر (اختياري):** نزّل ملف `<file>.zlmsig` من الإصدار نفسه إلى المجلد نفسه، ثم شغّل [أمر التحقق في القسم الإنجليزي](#verify) في Windows PowerShell، بعد ضبط معرّف التطبيق (`ZLM.MediaDownloader` أو `ZLM.PhotoAI` أو `ZLM.AudioStudioAI`) ورقم الإصدار بدون `v`، مثل `1.1.3`. النتيجة `True` تعني أن ZLM Software وقّعت الملف لهذا التطبيق وهذا الإصدار. معرّف المفتاح الحالي `zlm-update-2026-01`، وإذا تغيّر المفتاح يومًا فستذكر ذلك ملاحظات الإصدار وهذه الصفحة.
+**2. توقيع الناشر (اختياري):** نزّل ملف `<file>.zlmsig` من الإصدار نفسه إلى المجلد نفسه، ثم شغّل [أمر التحقق في القسم الإنجليزي](#verify) في Windows PowerShell، بعد ضبط معرّف التطبيق (`ZLM.MediaDownloader` أو `ZLM.PhotoAI` أو `ZLM.AudioStudioAI` أو `ZLM.Converter`) ورقم الإصدار بدون `v`، مثل `1.1.3`. النتيجة `True` تعني أن ZLM Software وقّعت الملف لهذا التطبيق وهذا الإصدار. معرّف المفتاح الحالي `zlm-update-2026-01`، وإذا تغيّر المفتاح يومًا فستذكر ذلك ملاحظات الإصدار وهذه الصفحة.
 
 ### الخصوصية
 تعالج التطبيقات الملفات على جهازك، ولا ترسل بيانات استخدام، ولا ترفع ملفاتك. ويُستخدم الإنترنت للتحقق من التحديثات وللتنزيلات التي توافق عليها.

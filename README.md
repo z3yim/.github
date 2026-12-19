@@ -31,6 +31,7 @@
 | <img src="https://raw.githubusercontent.com/z3yim/ZLM-Audio-Studio-AI/main/docs/assets/app-icon.png" width="40" alt=""> | **[ZLM Audio Studio AI](https://github.com/z3yim/ZLM-Audio-Studio-AI)** | Multi-track audio editing with local AI stem separation. | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Audio-Studio-AI?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) |
 | <img src="https://raw.githubusercontent.com/z3yim/ZLM-Clean-Pro/main/docs/screenshots/app-icon.png" width="40" alt=""> | **[ZLM Clean Pro](https://github.com/z3yim/ZLM-Clean-Pro)** | Safe cleanup of Windows and Adobe caches, with browser data always protected. From the Microsoft Store. | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Clean-Pro?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Clean-Pro/releases/latest) |
 | <img src="https://raw.githubusercontent.com/z3yim/MP3zero/main/docs/screenshots/app-icon.png" width="40" alt=""> | **[MP3zero](https://github.com/z3yim/MP3zero)** | Remove covers, tags and hidden metadata from MP3, FLAC, WAV and M4A files, with the audio kept bit for bit. | [![Latest](https://img.shields.io/github/v/release/z3yim/MP3zero?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/MP3zero/releases/latest) |
+| <img src="https://raw.githubusercontent.com/z3yim/ZLM-Converter/main/docs/screenshots/app-icon.png" width="40" alt=""> | **[ZLM Converter](https://github.com/z3yim/ZLM-Converter)** | Convert audio and video files to WAV, MP3 or AAC, with a right-click menu. | [![Latest](https://img.shields.io/github/v/release/z3yim/ZLM-Converter?style=flat-square&label=&color=0E7C86)](https://github.com/z3yim/ZLM-Converter/releases/latest) |
 
 ### 🛡️ Our security commitments
 - **Signed updates.** Every update is checked with SHA-256 and a ZLM Software publisher signature before it is installed. ZLM Clean Pro is updated by the Microsoft Store, which signs its packages.
@@ -66,6 +67,7 @@ These files apply to every ZLM Software repository that does not have its own co
 | **[ZLM Audio Studio AI](https://github.com/z3yim/ZLM-Audio-Studio-AI)** | تحرير صوتي متعدد المسارات مع فصل المصادر بالذكاء الاصطناعي على جهازك. |
 | **[ZLM Clean Pro](https://github.com/z3yim/ZLM-Clean-Pro)** | تنظيف آمن لذاكرة Windows وAdobe المؤقتة مع حماية دائمة لبيانات المتصفحات، من متجر Microsoft. |
 | **[MP3zero](https://github.com/z3yim/MP3zero)** | حذف الأغلفة والوسوم والبيانات الوصفية المخفية من ملفات MP3 وFLAC وWAV وM4A، والصوت يبقى كما هو بتاً بتاً. |
+| **[ZLM Converter](https://github.com/z3yim/ZLM-Converter)** | تحويل ملفات الصوت والفيديو إلى WAV أو MP3 أو AAC، مع قائمة كليك يمين. |
 
 ### 🛡️ التزاماتنا الأمنية
 - **تحديثات موقّعة:** يُفحص كل تحديث ببصمة SHA-256 وبتوقيع ناشر ZLM Software قبل تثبيته، ومفتاح التوقيع لا يُحفظ على GitHub أبدًا. [طريقة التحقق بنفسك](SECURITY.md#arabic). أما ZLM Clean Pro فيحدّثه متجر Microsoft الذي يوقّع حزمه.

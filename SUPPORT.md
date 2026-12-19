@@ -14,7 +14,7 @@
 
 | You want to… | Go to |
 |---|---|
-| **Download or install** an app | The app's README and its latest release: [Media Downloader](https://github.com/z3yim/ZLM-Media-Downloader/releases/latest) · [Photo AI](https://github.com/z3yim/ZLM-Photo-AI/releases/latest) · [Audio Studio AI](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) |
+| **Download or install** an app | The app's README and its latest release: [Media Downloader](https://github.com/z3yim/ZLM-Media-Downloader/releases/latest) · [Photo AI](https://github.com/z3yim/ZLM-Photo-AI/releases/latest) · [Audio Studio AI](https://github.com/z3yim/ZLM-Audio-Studio-AI/releases/latest) · [ZLM Converter](https://github.com/z3yim/ZLM-Converter/releases/latest) |
 | **Report a bug** or ask a question | **Issues** in the app's repository |
 | **Report a security problem** | **Never in a public issue.** Follow the [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md) and use **Security › Report a vulnerability** |
 | **Check that a file is genuine** | [Check a download yourself](https://github.com/z3yim/.github/blob/main/SECURITY.md#verify) |
